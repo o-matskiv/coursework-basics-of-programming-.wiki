@@ -2,6 +2,11 @@
 ===Структура файлу про школи:===
 *OBJECTID, URN, SCHOOL_NAM, TYPE, PHASE, ADDRESS, TOWN, POSTCODE, STATUS, GENDER, EASTING, NORTHING, WARD_NAME, LSOA_NAME, LA_NAME, WEBLINK, AGE, map_icon, Primary, x, y
 *(Номер, Uniform Resource Name (Єдине ім'я ресурсу), назва школи, тип, фаза, адреса, місто, поштовий індекс, статус, гендер (для хлопців/для дівчат/нейтральна), схід, південь, назва відділення, Layer Super Output Area Name, веб-сайт, вік, початкова школа, (1 - так, 0 - ні) широта, довгота)
+*Програма буде працювати з такими пунктами цього файлу:
+** SCHOOL_NAM
+** ADDRESS
+** TOWN
 ===Структура файлу про ціни на житло:===
 *Code,Ward_name,Borough,Year,Measure,Value
 *(унікальний код округу, ім'я округу, район, як виміряли значення, значення)
+*Програма буде працювати з всіма пунктами цього файлу
