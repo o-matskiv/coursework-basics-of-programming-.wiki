@@ -39,5 +39,4 @@ def main():
     wrte_csv('safe.csv', lst)
 
 
-if __name__ == '__main__':
-    main()
+main()
