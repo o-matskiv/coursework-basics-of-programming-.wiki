@@ -1,5 +1,5 @@
 Клас Ward має атрибути  schools (масив шкіл в цьому окрузі), crimes (масив злочинів, скоєних у цьому окрузі), price (середня ціна на житло у цьому окрузі)
-*    def __init__(self, schools, crimes, price) ініціалізація
+*    ((*def __init__(self, schools, crimes, price)*)) ініціалізація
 
 *    def number_of_schools(self): повертає кількість шкіл в окрузі
 
