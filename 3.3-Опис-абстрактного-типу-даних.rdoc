@@ -1,29 +1,29 @@
 Клас Ward має атрибути  schools (масив шкіл в цьому окрузі), crimes (масив злочинів, скоєних у цьому окрузі), price (середня ціна на житло у цьому окрузі)
-*    ((*def __init__(self, schools, crimes, price)*)) ініціалізація
+*    def __init__(self, schools, crimes, price) - ініціалізація
 
-*    def number_of_schools(self): повертає кількість шкіл в окрузі
+*    def number_of_schools(self) - повертає кількість шкіл в окрузі
 
-*    def number_of_crimes(self) повертає кількість злочинів в окрузі
+*    def number_of_crimes(self) - повертає кількість злочинів в окрузі
 
-*    def get_price(self) повертає середню ціну на житло у цьому окрузі
+*    def get_price(self)-  повертає середню ціну на житло у цьому окрузі
 
 Класс Ward_Array буде містити елементи класу Ward
 Класс Ward_Array має такі методи:
-*    def __init__(self): ініціалізація
+*    def __init__(self) - ініціалізація
 
-*    def is_empty(self): перевірка, чи масив пустий
+*    def is_empty(self) - перевірка, чи масив пустий
 
-*    def __contains__(self, value): перевірка, чи масив містить певний елемент
+*    def __contains__(self, value) - перевірка, чи масив містить певний елемент
 
-*    def add(self, value): додати новий елемент в масив
+*    def add(self, value) - додати новий елемент в масив
 
-*    def all_ward_names(self) повертає масив назв всіх округів
+*    def all_ward_names(self) - повертає масив назв всіх округів
 
-*    def __str__(self):
+*    def __str__(self)
 
-*    def __len__(self):
+*    def __len__(self)
 
-*    def __iter__(self):
+*    def __iter__(self)
 
 
        
